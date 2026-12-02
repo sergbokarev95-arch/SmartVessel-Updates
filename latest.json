@@ -2,16 +2,17 @@
   "schema": 1,
   "channel": "smartvessel-v5",
   "available": true,
-  "build": 218,
+  "build": 222,
   "supported_base_builds": [
     187,
     192,
     197,
     205,
-    209
+    209,
+    218
   ],
-  "size": 4050393,
-  "sha256": "71f3756fdfed16248376ceabe604b8940a539054305cfb2588f98c6bdc229238",
-  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-218/SmartVessel5_Installer.zip",
-  "notes": "Direct update from verified Builds 187, 192, 197, 205, 209. SmartVessel 5.0: optional ZALIV VOSTOK reporting exclusion; fixed 37-line Submit Data, master name in header, and yesterday defaults in passage calculator. No workbook included; existing data and templates are preserved. Unsigned installer: install only with IT approval and normal antivirus checks."
+  "size": 4052872,
+  "sha256": "4849d7519a238b7d33322111dc51bea2ced9d0c7845a737280a65121ed675784",
+  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-222/SmartVessel5_Installer.zip",
+  "notes": "Direct update from verified Builds 187, 192, 197, 205, 209, 218. SmartVessel 5.0: visible Submit diagnostics, compact ZALIV VOSTOK dialog and confirmed active-month reset; optional reporting exclusion, fixed 37-line Submit Data, master name in header, and yesterday defaults in passage calculator. No workbook included; existing data and templates are preserved. Unsigned installer: install only with IT approval and normal antivirus checks."
 }
