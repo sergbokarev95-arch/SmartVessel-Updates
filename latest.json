@@ -2,9 +2,10 @@
   "schema": 1,
   "channel": "smartvessel-v5",
   "available": true,
-  "build": 173,
-  "size": 4036689,
-  "sha256": "2a3e01eb48f454ff3e2380bd783ffcdd702bada36b6287889ad0d1deca54ac47",
-  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-173/SmartVessel5_Installer.zip",
-  "notes": "Pre-release test for exact Build 165 only. Passage calculator, optional monthly JSON backup, simplified settings, update-cache cleanup and menu polish. Unsigned installer: controlled testing only, with IT approval and normal antivirus checks. Do not proceed if Windows or antivirus blocks the installation."
+  "build": 205,
+  "required_base_build": 197,
+  "size": 4041145,
+  "sha256": "d94737fefc3c4230135d8ac04f4c3c70d52a80486515e980539588f6f88f5814",
+  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-205/SmartVessel5_Installer.zip",
+  "notes": "Requires exact installed Build 197. SmartVessel 5.0: fixed 37-line Submit Data, master name in header, and yesterday defaults in passage calculator. No workbook included; existing data and templates are preserved. Unsigned installer: install only with IT approval and normal antivirus checks."
 }
