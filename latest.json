@@ -2,9 +2,9 @@
   "schema": 1,
   "channel": "smartvessel-v5",
   "available": true,
-  "build": 163,
-  "size": 4028146,
-  "sha256": "2b060e9db99c06260d0267298a9bb822270cb20cbd0485ff0a2d4762d84604b1",
-  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-163/SmartVessel5_Installer.zip",
-  "notes": "Test update for exact Build 156 only. Corrected destination selection, duplicate confirmation, text selection and manifest cache. Unsigned installer: controlled testing only, with IT approval and normal antivirus checks. Do not proceed if Windows or antivirus blocks the installation."
+  "build": 165,
+  "size": 4028637,
+  "sha256": "e7fea9e52d2a22e9f690a5ae92c0384feb810137c51e3d3bcd99f61f209ee4d0",
+  "url": "https://github.com/sergbokarev95-arch/SmartVessel-Updates/releases/download/v5-build-165/SmartVessel5_Installer.zip",
+  "notes": "Test update for exact Build 163 only. OTA verification; no functional changes. Unsigned installer: controlled testing only, with IT approval and normal antivirus checks. Do not proceed if Windows or antivirus blocks the installation."
 }
